@@ -62,6 +62,7 @@
     "zod": "^4.1.13"
   },
   "devDependencies": {
+    "@mswjs/interceptors": "^0.45.14",
     "@release-it/keep-a-changelog": "^8.0.0",
     "@types/bun": "^1.1.14",
     "msw": "^3.0.0",

@@ -18,6 +18,9 @@ importers:
         specifier: ^4.1.13
         version: 4.6.7
     devDependencies:
+      '@mswjs/interceptors':
+        specifier: ^0.45.14
+        version: 0.45.14
       '@release-it/keep-a-changelog':
         specifier: ^8.0.0
         version: 8.0.1(release-it@21.1.3(@types/node@26.6.6))
